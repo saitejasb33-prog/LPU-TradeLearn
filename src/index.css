@@ -1,0 +1,360 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    overflow-x: hidden;
+    max-width: 100vw;
+    width: 100%;
+  }
+
+  body {
+    background-color: #0B0E14;
+    color: #F1F5F9;
+    font-family: 'Inter', system-ui, sans-serif;
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Professional trading terminal button micro-interaction */
+  .btn-terminal {
+    transition: transform 150ms ease-out, background-color 150ms ease-out, border-color 150ms ease-out;
+  }
+  .btn-terminal:active {
+    transform: scale(0.98);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, ::before, ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+    .btn-terminal:active {
+      transform: none !important;
+    }
+  }
+}
+
+/* ===================================================
+   GOOGLE ADSENSE CONTAINER & LAYOUT PROTECTION
+   Prevents Auto Ads from causing horizontal scroll or covering controls
+   =================================================== */
+ins.adsbygoogle {
+  display: block;
+  max-width: 100% !important;
+  overflow: hidden !important;
+}
+
+/* Ad protection classes: prevent ads from overlaying critical controls */
+.ad-protected {
+  position: relative;
+  z-index: 30;
+}
+
+
+/* ===================================================
+   TRADEMASTER V40 THEME SYSTEM
+   Light Mode, Dark Mode & Night Mode
+   =================================================== */
+
+/* ---------------------------------------------------
+   1. LIGHT MODE (.theme-light)
+   Clean light background, high contrast, crisp cards
+   --------------------------------------------------- */
+.theme-light {
+  color-scheme: light;
+}
+
+body.theme-light,
+.theme-light body {
+  background-color: #F8FAFC !important;
+  color: #0F172A !important;
+}
+
+.theme-light .bg-slate-950,
+.theme-light .bg-background {
+  background-color: #F8FAFC !important;
+}
+
+.theme-light .bg-slate-900,
+.theme-light .bg-background-card {
+  background-color: #FFFFFF !important;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05);
+}
+
+.theme-light .bg-slate-850,
+.theme-light .bg-slate-800,
+.theme-light .bg-background-subtle {
+  background-color: #F1F5F9 !important;
+}
+
+.theme-light .bg-slate-750 {
+  background-color: #E2E8F0 !important;
+}
+
+.theme-light .border-slate-800,
+.theme-light .border-slate-800\/80,
+.theme-light .border-slate-800\/60,
+.theme-light .border-slate-800\/40 {
+  border-color: #E2E8F0 !important;
+}
+
+.theme-light .border-slate-700,
+.theme-light .border-slate-700\/60 {
+  border-color: #CBD5E1 !important;
+}
+
+/* Opacity variants */
+.theme-light .bg-slate-950\/90,
+.theme-light .bg-slate-950\/80,
+.theme-light .bg-slate-950\/60,
+.theme-light .bg-slate-950\/50,
+.theme-light .bg-slate-950\/40 {
+  background-color: rgba(248, 250, 252, 0.9) !important;
+}
+
+.theme-light .bg-slate-900\/90,
+.theme-light .bg-slate-900\/80,
+.theme-light .bg-slate-900\/70,
+.theme-light .bg-slate-900\/60,
+.theme-light .bg-slate-900\/50,
+.theme-light .bg-slate-900\/40,
+.theme-light .bg-background\/95 {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+}
+
+.theme-light .bg-slate-800\/90,
+.theme-light .bg-slate-800\/80,
+.theme-light .bg-slate-800\/60,
+.theme-light .bg-slate-800\/50 {
+  background-color: rgba(241, 245, 249, 0.95) !important;
+}
+
+/* Modal and dialog backdrop */
+.theme-light .fixed.inset-0.bg-slate-950\/85,
+.theme-light .fixed.inset-0.bg-slate-950\/80 {
+  background-color: rgba(15, 23, 42, 0.45) !important;
+}
+
+/* Typography contrast */
+.theme-light .text-white,
+.theme-light .text-slate-100 {
+  color: #0F172A !important;
+}
+
+.theme-light .text-slate-200 {
+  color: #1E293B !important;
+}
+
+.theme-light .text-slate-300 {
+  color: #334155 !important;
+}
+
+.theme-light .text-slate-400 {
+  color: #475569 !important;
+}
+
+.theme-light .text-slate-500 {
+  color: #64748B !important;
+}
+
+/* Inputs, Textareas, Selects & Options */
+.theme-light input:not([type="checkbox"]):not([type="radio"]),
+.theme-light select,
+.theme-light textarea {
+  background-color: #FFFFFF !important;
+  color: #0F172A !important;
+  border-color: #CBD5E1 !important;
+}
+
+.theme-light input::placeholder,
+.theme-light textarea::placeholder {
+  color: #94A3B8 !important;
+}
+
+.theme-light option {
+  background-color: #FFFFFF !important;
+  color: #0F172A !important;
+}
+
+/* Buttons with white text on colored backgrounds */
+.theme-light .bg-purple-600,
+.theme-light .bg-purple-600 .text-white,
+.theme-light .bg-trade-accent,
+.theme-light .bg-trade-accent .text-white,
+.theme-light .bg-emerald-600,
+.theme-light .bg-emerald-600 .text-white,
+.theme-light .bg-rose-600,
+.theme-light .bg-rose-600 .text-white {
+  color: #FFFFFF !important;
+}
+
+.theme-light .bg-trade-green {
+  color: #022c22 !important;
+}
+
+/* Custom Scrollbar in Light Mode */
+.theme-light ::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+.theme-light ::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+}
+
+.theme-light ::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* ---------------------------------------------------
+   2. DARK MODE (.theme-dark)
+   Professional high-contrast trading terminal
+   --------------------------------------------------- */
+.theme-dark {
+  color-scheme: dark;
+}
+
+body.theme-dark,
+.theme-dark body {
+  background-color: #0B0E14 !important;
+  color: #F1F5F9 !important;
+}
+
+.theme-dark .bg-slate-950,
+.theme-dark .bg-background {
+  background-color: #0B0E14 !important;
+}
+
+.theme-dark .bg-slate-900,
+.theme-dark .bg-background-card {
+  background-color: #141B26 !important;
+}
+
+.theme-dark .border-slate-800 {
+  border-color: #1E293B !important;
+}
+
+/* ---------------------------------------------------
+   3. NIGHT MODE (.theme-night)
+   Low-glare, low visual intensity, comfortable soft contrast
+   --------------------------------------------------- */
+.theme-night {
+  color-scheme: dark;
+}
+
+body.theme-night,
+.theme-night body {
+  background-color: #05070A !important;
+  color: #CBD5E1 !important;
+}
+
+.theme-night .bg-slate-950,
+.theme-night .bg-background {
+  background-color: #05070A !important;
+}
+
+.theme-night .bg-slate-900,
+.theme-night .bg-background-card {
+  background-color: #0B0F17 !important;
+}
+
+.theme-night .bg-slate-850,
+.theme-night .bg-slate-800,
+.theme-night .bg-background-subtle {
+  background-color: #101622 !important;
+}
+
+.theme-night .border-slate-800 {
+  border-color: #161F2C !important;
+}
+
+.theme-night .border-slate-700 {
+  border-color: #1F2A3B !important;
+}
+
+.theme-night .text-white {
+  color: #E2E8F0 !important;
+}
+
+.theme-night .text-slate-100 {
+  color: #CBD5E1 !important;
+}
+
+.theme-night .text-slate-200 {
+  color: #94A3B8 !important;
+}
+
+.theme-night .text-slate-300 {
+  color: #8392A5 !important;
+}
+
+.theme-night .text-slate-400 {
+  color: #64748B !important;
+}
+
+.theme-night .bg-slate-900\/90,
+.theme-night .bg-slate-900\/80,
+.theme-night .bg-slate-950\/90,
+.theme-night .bg-background\/95 {
+  background-color: rgba(11, 15, 23, 0.95) !important;
+}
+
+.theme-night ::-webkit-scrollbar-track {
+  background: #05070A;
+}
+
+.theme-night ::-webkit-scrollbar-thumb {
+  background: #161F2C;
+}
+
+.theme-night ::-webkit-scrollbar-thumb:hover {
+  background: #253347;
+}
+
+/* Custom Financial Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0E14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E293B;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Pulse animation for live prices */
+@keyframes flashGreen {
+  0% { background-color: rgba(16, 185, 129, 0.3); }
+  100% { background-color: transparent; }
+}
+
+@keyframes flashRed {
+  0% { background-color: rgba(239, 68, 68, 0.3); }
+  100% { background-color: transparent; }
+}
+
+.flash-up {
+  animation: flashGreen 0.6s ease-out;
+}
+
+.flash-down {
+  animation: flashRed 0.6s ease-out;
+}

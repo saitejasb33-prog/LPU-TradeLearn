@@ -1,0 +1,433 @@
+// src/i18n/types.ts
+// Authoritative translation types and keys for TRADEMASTER V41
+
+import { AppLanguage, AppTheme } from '../types';
+
+export interface TranslationDictionary {
+  // Navigation & Core Tabs
+  nav_dashboard: string;
+  nav_training: string;
+  nav_traderProfile: string;
+  nav_markets: string;
+  nav_terminal: string;
+  nav_practice: string;
+  nav_learn: string;
+  nav_strategies: string;
+  nav_backtest: string;
+  nav_journal: string;
+  nav_analytics: string;
+  nav_coach: string;
+  nav_settings: string;
+  nav_signOut: string;
+  nav_signIn: string;
+  nav_paperOnly: string;
+
+  // Common Actions
+  action_buy: string;
+  action_sell: string;
+  action_long: string;
+  action_short: string;
+  action_close: string;
+  action_cancel: string;
+  action_save: string;
+  action_confirm: string;
+  action_retry: string;
+  action_startPractice: string;
+  action_viewGuide: string;
+  action_stepCandle: string;
+  action_restartSession: string;
+  action_resume: string;
+  action_pause: string;
+  action_explore: string;
+  action_submit: string;
+  action_filter: string;
+  action_search: string;
+  action_reset: string;
+  action_next: string;
+  action_previous: string;
+  action_view: string;
+  action_edit: string;
+  action_delete: string;
+  action_export: string;
+  action_refresh: string;
+  action_loading: string;
+  action_execute: string;
+
+  // Dashboard & Skill Scores
+  dashboard_title: string;
+  dashboard_todaysDrill: string;
+  dashboard_todaysDrillSubtitle: string;
+  dashboard_tradingSkillScore: string;
+  dashboard_overallSkillScore: string;
+  dashboard_technicalAnalysis: string;
+  dashboard_marketStructure: string;
+  dashboard_riskManagement: string;
+  dashboard_tradeExecution: string;
+  dashboard_strategy: string;
+  dashboard_psychology: string;
+  dashboard_backtesting: string;
+  dashboard_paperBalance: string;
+  dashboard_portfolioValue: string;
+  dashboard_recentTrades: string;
+  dashboard_viewAllTrades: string;
+  dashboard_noTrades: string;
+  dashboard_startTrading: string;
+  dashboard_quickStats: string;
+
+  // Markets Watchlist
+  markets_title: string;
+  markets_subtitle: string;
+  markets_searchPlaceholder: string;
+  markets_all: string;
+  markets_equities: string;
+  markets_indices: string;
+  markets_crypto: string;
+  markets_forex: string;
+  markets_commodities: string;
+  markets_colSymbol: string;
+  markets_colPrice: string;
+  markets_colChange: string;
+  markets_colHigh: string;
+  markets_colLow: string;
+  markets_colVolume: string;
+  markets_colAction: string;
+  markets_tradeBtn: string;
+  markets_chartBtn: string;
+
+  // Terminal / Simulator
+  terminal_title: string;
+  terminal_subtitle: string;
+  terminal_orderTicket: string;
+  terminal_marketOrder: string;
+  terminal_limitOrder: string;
+  terminal_stopOrder: string;
+  terminal_buyLong: string;
+  terminal_sellShort: string;
+  terminal_quantity: string;
+  terminal_limitPrice: string;
+  terminal_stopPrice: string;
+  terminal_takeProfitPrice: string;
+  terminal_placeOrder: string;
+  terminal_positions: string;
+  terminal_orders: string;
+  terminal_noPositions: string;
+  terminal_noOrders: string;
+  terminal_colSymbol: string;
+  terminal_colSide: string;
+  terminal_colQty: string;
+  terminal_colEntry: string;
+  terminal_colCurrent: string;
+  terminal_colPnL: string;
+  terminal_closePosition: string;
+  terminal_accountSummary: string;
+  terminal_buyingPower: string;
+  terminal_cashBalance: string;
+  terminal_marginUsed: string;
+
+  // Post Trade Review
+  review_modalTitle: string;
+  review_modalSubtitle: string;
+  review_pnl: string;
+  review_tradeType: string;
+  review_symbol: string;
+  review_setupReason: string;
+  review_setupReasonPlaceholder: string;
+  review_didFollowPlan: string;
+  review_yes: string;
+  review_no: string;
+  review_emotions: string;
+  review_calm: string;
+  review_anxious: string;
+  review_fomo: string;
+  review_greedy: string;
+  review_revenge: string;
+  review_notes: string;
+  review_saveToJournal: string;
+  review_skip: string;
+
+  // Practice & Live Market
+  practice_title: string;
+  practice_simulatedData: string;
+  practice_educationalNotice: string;
+  practice_currentPrice: string;
+  practice_entryPrice: string;
+  practice_stopLoss: string;
+  practice_takeProfit: string;
+  practice_target: string;
+  practice_quantity: string;
+  practice_orderType: string;
+  practice_virtualCash: string;
+  practice_unrealizedPnL: string;
+  practice_realizedPnL: string;
+  practice_winRate: string;
+  practice_marketBehavior: string;
+  practice_aiCoachTip: string;
+  practice_sessionStats: string;
+  practice_tradesTaken: string;
+  practice_newSession: string;
+  practice_marketRegime: string;
+
+  // Chart Training Hub & Drill
+  training_hubTitle: string;
+  training_hubSubtitle: string;
+  training_levelBeginner: string;
+  training_levelIntermediate: string;
+  training_levelAdvanced: string;
+  training_officialCurriculum: string;
+  training_explorationMode: string;
+  training_completedScenarios: string;
+  training_availableScenarios: string;
+  training_questionPrompt: string;
+  training_revealOutcome: string;
+  drill_modalTitle: string;
+  drill_modalSubtitle: string;
+  drill_submit: string;
+  drill_completed: string;
+  drill_explanation: string;
+  drill_nextQuestion: string;
+  drill_scoreEarned: string;
+
+  // Learn
+  learn_title: string;
+  learn_subtitle: string;
+  learn_curriculum: string;
+  learn_module: string;
+  learn_lesson: string;
+  learn_progress: string;
+  learn_startLesson: string;
+  learn_continueLesson: string;
+  learn_completed: string;
+  learn_unlocked: string;
+  learn_conceptWord: string;
+  learn_practicalContext: string;
+  learn_stepOf: string;
+  learn_tab_modules: string;
+  learn_tab_sort_it: string;
+  learn_tab_fix_it: string;
+  learn_tab_next_candle: string;
+  learn_end_module_goals: string;
+  learn_pro_tip_title: string;
+  learn_pro_tip_content: string;
+  learn_prerequisite_note: string;
+  learn_playable_demo_subtitle: string;
+  learn_hide_visual_aids: string;
+  learn_show_visual_aids: string;
+  learn_key_concept_zone: string;
+  learn_interactive_chart_subtitle: string;
+  learn_situation: string;
+  learn_fix_advice: string;
+  learn_verify_mastery: string;
+  learn_saving_progress: string;
+  learn_lesson_completed_xp: string;
+  learn_proceed_next: string;
+  learn_celebration_mastered: string;
+  learn_celebration_congrats: string;
+  learn_celebration_solid_understanding: string;
+  learn_celebration_xp_earned: string;
+  learn_celebration_next_unlocked: string;
+  learn_celebration_continue_btn: string;
+  learn_sort_it_title: string;
+  learn_sort_it_desc: string;
+  learn_sort_it_score: string;
+  learn_sort_it_uptrend: string;
+  learn_sort_it_downtrend: string;
+  learn_sort_it_sideways: string;
+  learn_sort_it_correct: string;
+  learn_sort_it_incorrect: string;
+  learn_fix_it_title: string;
+  learn_fix_it_subtitle: string;
+  learn_fix_it_safe: string;
+  learn_fix_it_danger: string;
+  learn_fix_it_problem: string;
+  learn_fix_it_slider_label: string;
+  learn_fix_it_pivot_support: string;
+  learn_fix_it_selected_stop: string;
+  learn_fix_it_success: string;
+  learn_fix_it_too_tight: string;
+  learn_next_candle_title: string;
+  learn_next_candle_subtitle: string;
+  learn_next_candle_hidden_bars: string;
+  learn_next_candle_play: string;
+  learn_next_candle_pause: string;
+  learn_next_candle_step: string;
+  learn_next_candle_reset: string;
+  learn_next_candle_prompt: string;
+  learn_next_candle_lock_prediction: string;
+  learn_quiz: string;
+  learn_submitQuiz: string;
+  learn_congrats: string;
+
+  // Strategies
+  strategies_title: string;
+  strategies_subtitle: string;
+  strategies_newStrategy: string;
+  strategies_winRate: string;
+  strategies_riskReward: string;
+  strategies_timeframe: string;
+  strategies_rules: string;
+  strategies_backtestBtn: string;
+
+  // Backtest
+  backtest_title: string;
+  backtest_subtitle: string;
+  backtest_runSimulation: string;
+  backtest_asset: string;
+  backtest_period: string;
+  backtest_initialCapital: string;
+  backtest_totalTrades: string;
+  backtest_netProfit: string;
+  backtest_maxDrawdown: string;
+  backtest_profitFactor: string;
+  backtest_sharpeRatio: string;
+
+  // Journal
+  journal_title: string;
+  journal_subtitle: string;
+  journal_newEntry: string;
+  journal_totalEntries: string;
+  journal_winRatio: string;
+  journal_avgPnL: string;
+  journal_filterTag: string;
+  journal_noEntries: string;
+
+  // Analytics
+  analytics_title: string;
+  analytics_subtitle: string;
+  analytics_overview: string;
+  analytics_equityCurve: string;
+  analytics_winLossDist: string;
+  analytics_tradeCount: string;
+  analytics_avgWin: string;
+  analytics_avgLoss: string;
+  analytics_expectancy: string;
+
+  // Settings & Appearance
+  settings_title: string;
+  settings_subtitle: string;
+  settings_appearance: string;
+  settings_appearanceDesc: string;
+  settings_themeLight: string;
+  settings_themeDark: string;
+  settings_themeNight: string;
+  settings_language: string;
+  settings_languageDesc: string;
+  settings_langEnglish: string;
+  settings_langHindi: string;
+  settings_langHinglish: string;
+  settings_learningLevel: string;
+  settings_profileTab: string;
+  settings_displayName: string;
+  settings_saveChanges: string;
+  settings_savedSuccess: string;
+
+  // Greetings
+  greeting_morning: string;
+  greeting_afternoon: string;
+  greeting_evening: string;
+  greeting_night: string;
+  greeting_fallbackTrader: string;
+
+  // AI Coach
+  coach_title: string;
+  coach_subtitle: string;
+  coach_challengeMe: string;
+  coach_analyzing: string;
+  coach_structureVerified: string;
+  coach_letsReview: string;
+  coach_guardrailBanner: string;
+  coach_askPlaceholder: string;
+  coach_sendBtn: string;
+  coach_suggestedQuestions: string;
+  coach_sampleQ1: string;
+  coach_sampleQ2: string;
+  coach_sampleQ3: string;
+  coach_typing: string;
+
+  // Auth Modal
+  auth_modalTitleLogin: string;
+  auth_modalTitleSignup: string;
+  auth_emailLabel: string;
+  auth_emailPlaceholder: string;
+  auth_passwordLabel: string;
+  auth_passwordPlaceholder: string;
+  auth_nameLabel: string;
+  auth_namePlaceholder: string;
+  auth_confirmPasswordLabel: string;
+  auth_signInBtn: string;
+  auth_createAccountBtn: string;
+  auth_continueGoogle: string;
+  auth_noAccount: string;
+  auth_hasAccount: string;
+  auth_selectLanguage: string;
+
+  // Onboarding (Experience Level)
+  onboarding_levelTitle: string;
+  onboarding_levelSubtitle: string;
+  onboarding_beginnerTitle: string;
+  onboarding_beginnerDesc: string;
+  onboarding_intermediateTitle: string;
+  onboarding_intermediateDesc: string;
+  onboarding_advancedTitle: string;
+  onboarding_advancedDesc: string;
+  onboarding_dontKnowTitle: string;
+  onboarding_dontKnowDesc: string;
+  onboarding_continueBtn: string;
+
+  // Toasts / Notifications
+  msg_tradeExecuted: string;
+  msg_tradeClosed: string;
+  msg_errorGeneric: string;
+  msg_drillCompleted: string;
+  msg_journalSaved: string;
+
+  // Bug Reporting System (TRADEMASTER)
+  bug_reportBug: string;
+  bug_reportTitle: string;
+  bug_reportSubtitle: string;
+  bug_fieldTitle: string;
+  bug_fieldTitlePlaceholder: string;
+  bug_fieldCategory: string;
+  bug_fieldSeverity: string;
+  bug_severityLow: string;
+  bug_severityMed: string;
+  bug_severityHigh: string;
+  bug_severityCrit: string;
+  bug_fieldDesc: string;
+  bug_fieldDescPlaceholder: string;
+  bug_fieldSteps: string;
+  bug_fieldStepsPlaceholder: string;
+  bug_fieldExpected: string;
+  bug_fieldExpectedPlaceholder: string;
+  bug_fieldActual: string;
+  bug_fieldActualPlaceholder: string;
+  bug_fieldScreenshot: string;
+  bug_dropScreenshot: string;
+  bug_removeScreenshot: string;
+  bug_diagnosticsTitle: string;
+  bug_diagnosticsNotice: string;
+  bug_submitBtn: string;
+  bug_submitting: string;
+  bug_cancel: string;
+  bug_successTitle: string;
+  bug_successMsg: string;
+  bug_successSub: string;
+  bug_emailFailMsg: string;
+  bug_viewMyReports: string;
+  bug_submitAnother: string;
+  bug_myReportsTitle: string;
+  bug_myReportsSubtitle: string;
+  bug_noReports: string;
+  bug_statusOpen: string;
+  bug_statusInReview: string;
+  bug_statusInProgress: string;
+  bug_statusResolved: string;
+  bug_statusClosed: string;
+  bug_statusDuplicate: string;
+  bug_statusWontFix: string;
+  bug_adminNotes: string;
+  bug_errorBoundaryTitle: string;
+  bug_errorBoundaryDesc: string;
+}
+
+export type TranslationKey = keyof TranslationDictionary;
+

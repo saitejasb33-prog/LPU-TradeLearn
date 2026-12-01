@@ -1,0 +1,18 @@
+{
+  "short_name": "TradeLearn",
+  "name": "LPU TradeLearn",
+  "description": "Trading education, chart-training, paper-trading, simulation, and personal trading-coach platform. Learn • Practice • Master.",
+  "icons": [
+    {
+      "src": "/lpu-tradelearn-logo.jpg",
+      "type": "image/jpeg",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#090d16",
+  "theme_color": "#10b981",
+  "display": "standalone",
+  "orientation": "portrait"
+}

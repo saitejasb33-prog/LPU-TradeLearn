@@ -1,0 +1,48 @@
+# robots.txt for LPU TradeLearn (https://lputradelearn.vercel.app)
+User-agent: *
+Allow: /
+Allow: /about
+Allow: /learn
+Allow: /learn/*
+Allow: /blog
+Allow: /blog/*
+Allow: /chart-training-guide
+Allow: /paper-trading-guide
+Allow: /faq
+Allow: /contact
+
+# Disallow authenticated application screens and functional trading terminals
+Disallow: /dashboard
+Disallow: /trading
+Disallow: /chart
+Disallow: /chart-training
+Disallow: /todays-drill
+Disallow: /portfolio
+Disallow: /journal
+Disallow: /strategies
+Disallow: /backtesting
+Disallow: /analytics
+Disallow: /profile
+Disallow: /settings
+Disallow: /api/
+
+# Explicit AdSense Bot Permissions for Public Educational Publisher Content
+User-agent: Mediapartners-Google
+Allow: /
+Allow: /about
+Allow: /learn
+Allow: /learn/*
+Allow: /blog
+Allow: /blog/*
+Allow: /chart-training-guide
+Allow: /paper-trading-guide
+Allow: /faq
+Allow: /contact
+Disallow: /dashboard
+Disallow: /trading
+Disallow: /chart
+Disallow: /portfolio
+Disallow: /journal
+Disallow: /api/
+
+Sitemap: https://lputradelearn.vercel.app/sitemap.xml
